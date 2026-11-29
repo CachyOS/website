@@ -6,6 +6,7 @@ import cloudflareLogo from '~/assets/images/cf_logo.svg';
 import cloudflareLogoDark from '~/assets/images/cf_logo_dark.svg';
 import frameworkLogo from '~/assets/images/framework_logo.svg';
 import frameworkLogoDark from '~/assets/images/framework_logo_dark.svg';
+import galeniusNodesLogo from '~/assets/images/galeniusnodes_logo.png';
 import zynerLogo from '~/assets/images/zyner_logo.svg';
 
 const sponsors = [
@@ -39,6 +40,13 @@ const sponsors = [
     alt: 'zyner logo',
     imageClassName: 'max-h-32 mb-5',
   },
+  {
+    name: 'galeniusnodes',
+    href: 'https://galeniusnodes.com/',
+    src: galeniusNodesLogo,
+    srcDark: galeniusNodesLogo,
+    alt: 'galenius nodes logo',
+  },
 ];
 ---
 
@@ -51,7 +59,7 @@ const sponsors = [
       {
         sponsors.map(({ href, src, srcDark, alt, imageClassName }) => (
           <div class="px-4 py-2 md:py-6 bg-white/50 shadow dark:shadow-none dark:bg-gray-800/80 rounded-lg grid place-items-center">
-            <a href={href}>
+            <a href={href} title={href}>
               <Image
                 src={src}
                 class={`block dark:hidden transform hover:scale-105 transition ease-in-out duration-1000 lg:w-60 ${imageClassName ?? ''}`}
