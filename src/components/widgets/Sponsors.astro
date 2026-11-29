@@ -59,7 +59,7 @@ const sponsors = [
       {
         sponsors.map(({ href, src, srcDark, alt, imageClassName }) => (
           <div class="px-4 py-2 md:py-6 bg-white/50 shadow dark:shadow-none dark:bg-gray-800/80 rounded-lg grid place-items-center">
-            <a href={href} title={href}>
+            <a href={href}>
               <Image
                 src={src}
                 class={`block dark:hidden transform hover:scale-105 transition ease-in-out duration-1000 lg:w-60 ${imageClassName ?? ''}`}
