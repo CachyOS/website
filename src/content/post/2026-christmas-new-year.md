@@ -15,6 +15,7 @@ We shipped six ISO releases, revamped the Package Installer, added support for E
 We're grateful to our new and existing sponsors for helping us deliver CachyOS worldwide.
 
 * **Galenius Nodes** joined us this year and provides an AMD Ryzen 9 7950X server for our GitHub Actions runners.
+* **[Zyner](https://zyner.org/)**, a non-profit association for IT enthusiasts, also joined us this year and runs our tier 1 mirror in Sweden.
 * **Framework** [increased its monthly Patreon contribution](https://discuss.cachyos.org/t/announcement-framework-is-tripling-its-support-for-cachyos/37042/) from $250 to **$850** in October.
 * **CDN77** delivered over 24 PB of packages and images through its worldwide network.
 * **Cloudflare** provides Cloudflare Pro for [cachyos.org](https://cachyos.org/).
